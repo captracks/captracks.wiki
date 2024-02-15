@@ -5,7 +5,7 @@ We're building some open source samples you can use and it's easy to purchase of
 After [requesting an API KEY](https://captracks.net/profile), posting to captracks is as simple as:
 
 ```
-curl -X POST "http://example.com/api/endpoint" \
+curl -X POST "https://captracks.net/api/sensor" \
      -H "Content-Type: application/json" \
      -H "X-API-KEY: your_api_key_here" \
      -d '{"id": 1234, "type": "temp", "value": 42.0}'
