@@ -2,6 +2,8 @@
 
 This tutorial will walk you through building a Raspberry Pi (3, 4 or 5) client for CapTracks that uploads sensor data.  We're using the [SHT30 Temperature And Humidity Sensor](https://www.adafruit.com/product/5064) and the folks at [adafruit.com](https://www.adafruit.com) sell these along with weatherproof options and it's also where we buy are Raspberry Pi Boards from. 
 
+https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi
+
 https://learn.adafruit.com/adafruit-sht31-d-temperature-and-humidity-sensor-breakout/python-circuitpython
 
 
@@ -11,7 +13,9 @@ Starting from a fresh OS install, run the following commands to install the soft
 
 ```
 sudo apt update && sudo apt upgrade -y
-
+sudo apt-get install -y python-smbus
+sudo apt-get install -y python3-pip
+sudo apt-get install -y i2c-tools
 
 ```
 
