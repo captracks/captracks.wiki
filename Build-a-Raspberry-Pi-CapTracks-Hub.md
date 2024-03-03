@@ -11,3 +11,8 @@ sudo apt update && sudo apt upgrade -y
 
 
 ```
+
+run `raspi-config` and enable the I2C interface 
+
+While you're in there, it's also a good idea to select to "expand your filesystem" under the advanced menu so you'll be able to use your entire SD card.
+
