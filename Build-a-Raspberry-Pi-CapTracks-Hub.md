@@ -13,10 +13,25 @@ Starting from a fresh OS install, run the following commands to install the soft
 
 ```
 sudo apt update && sudo apt upgrade -y
-sudo apt-get install -y python-smbus
+#sudo apt-get install -y python-smbus
 sudo apt-get install -y python3-pip
-sudo apt-get install -y i2c-tools
-
+#sudo apt-get install -y i2c-tools
+sudo apt install --upgrade python3-setuptools
+sudo apt install python3.11-venv
+python -m venv env --system-site-packages
+sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED
+cd ~
+pip3 install --upgrade adafruit-python-shell
+sudo raspi-config nonint do_i2c 0
+sudo raspi-config nonint do_spi 0
+sudo raspi-config nonint do_serial_hw 0
+sudo raspi-config nonint do_ssh 0
+sudo raspi-config nonint do_camera 0
+sudo raspi-config nonint disable_raspi_config_at_boot 0
+sudo apt-get install -y i2c-tools libgpiod-dev python3-libgpiod
+pip3 install --upgrade RPi.GPIO
+pip3 install --upgrade adafruit-blinka
+sudo pip3 install adafruit-circuitpython-sht31d
 ```
 
 run `raspi-config` and enable the I2C interface 
