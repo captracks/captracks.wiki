@@ -44,6 +44,6 @@ We may update this Privacy Policy from time to time. If we make material changes
 
 **7. Contact Us**
 
-If you have any questions about this Privacy Policy, please contact us at [Contact Information].
+If you have any questions about this Privacy Policy, please contact us at support@captracks.com.
 
-Thank you for choosing [Website Name]. Your trust is important to us, and we’re committed to protecting your privacy.
+Thank you for choosing CapTracks. Your trust is important to us, and we’re committed to protecting your privacy.
